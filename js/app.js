@@ -19,6 +19,9 @@ import {
   filterCourses,
   groupByProvince,
   weatherScene,
+  caddieAdvise,
+  DEFAULT_BAG,
+  wrap180,
 } from "./wind.js";
 
 const FAV_KEY = "livewind.favourites";
@@ -27,6 +30,9 @@ const CACHE_KEY = "livewind.cache";
 const HINT_KEY = "livewind.installDismissed";
 const WAKE_KEY = "livewind.keepAwake";
 const GEO_KEY = "livewind.geoNames";
+const BAG_KEY = "livewind.bag";
+const CADDIE_DIST_KEY = "livewind.caddieDistance";
+const CADDIE_SHOT_KEY = "livewind.caddieShot";
 const MAX_FAVOURITES = 8;
 const REFRESH_MS = 4 * 60 * 1000;
 
@@ -59,6 +65,10 @@ const state = {
   homeCountry: null,
   courses: [],
   nearest: null,
+  caddieDistance: 100,
+  caddieShot: 0,
+  caddieHeading: false,
+  bag: DEFAULT_BAG.map((club) => ({ ...club })),
 };
 
 let reqId = 0;
@@ -975,6 +985,7 @@ function render() {
   renderOutlook();
   renderStatus();
   renderWeatherBg();
+  renderCaddie();
 }
 
 function starIcon() {
@@ -1110,6 +1121,271 @@ function setupPullToRefresh() {
   app.addEventListener("touchcancel", end);
 }
 
+
+function loadBag() {
+  const saved = readJSON(BAG_KEY, null);
+  const byId = new Map(Array.isArray(saved) ? saved.map((club) => [club.id, club]) : []);
+  return DEFAULT_BAG.map((seed) => {
+    const match = byId.get(seed.id);
+    if (!match) return { ...seed };
+    const carry = Number(match.carryM);
+    return {
+      ...seed,
+      name: match.name || seed.name,
+      carryM: Number.isFinite(carry) ? carry : seed.carryM,
+      enabled: match.enabled !== false,
+    };
+  });
+}
+
+function saveBag() {
+  try { localStorage.setItem(BAG_KEY, JSON.stringify(state.bag)); } catch { /* ignore */ }
+}
+
+function loadCaddiePrefs() {
+  const dist = Number(localStorage.getItem(CADDIE_DIST_KEY));
+  state.caddieDistance = Number.isFinite(dist) ? Math.min(250, Math.max(50, dist)) : 100;
+  const shot = Number(localStorage.getItem(CADDIE_SHOT_KEY));
+  state.caddieShot = Number.isFinite(shot) ? ((shot % 360) + 360) % 360 : 0;
+  state.bag = loadBag();
+  applyCaddieOverride();
+}
+
+function applyCaddieOverride() {
+  try {
+    const raw = new URLSearchParams(window.location.search).get("caddie");
+    if (!raw) return;
+    const [distRaw, dirRaw] = raw.split(",").map((part) => part.trim());
+    const dist = Number(distRaw);
+    if (Number.isFinite(dist)) state.caddieDistance = Math.min(250, Math.max(50, dist));
+    if (!dirRaw) return;
+    const lower = dirRaw.toLowerCase();
+    if (lower === "into" || lower === "right" || lower === "left" || lower === "tail") {
+      state.caddieOverrideAim = lower;
+      return;
+    }
+    const deg = Number(dirRaw);
+    if (Number.isFinite(deg)) state.caddieShot = ((deg % 360) + 360) % 360;
+  } catch { /* ignore */ }
+}
+
+function resolvedShot(windFrom) {
+  const aim = state.caddieOverrideAim;
+  if (aim && windFrom != null && Number.isFinite(Number(windFrom))) {
+    const from = Number(windFrom);
+    if (aim === "into") return from;
+    if (aim === "tail") return (from + 180) % 360;
+    if (aim === "right") return (from + 270) % 360; // hitting so wind comes from the right
+    if (aim === "left") return (from + 90) % 360;
+  }
+  return state.caddieShot;
+}
+
+function setCaddieDistance(value) {
+  const next = Math.min(250, Math.max(50, Math.round(Number(value) / 5) * 5));
+  state.caddieDistance = next;
+  try { localStorage.setItem(CADDIE_DIST_KEY, String(next)); } catch { /* ignore */ }
+  renderCaddie();
+}
+
+function setCaddieShot(degrees) {
+  const next = ((Number(degrees) % 360) + 360) % 360;
+  state.caddieShot = next;
+  if (!state.caddieHeading && !state.caddieOverrideAim) {
+    try { localStorage.setItem(CADDIE_SHOT_KEY, String(Math.round(next))); } catch { /* ignore */ }
+  }
+  renderCaddie();
+}
+
+function renderCaddieBag() {
+  const list = document.getElementById("caddie-bag-list");
+  list.replaceChildren();
+  for (const club of state.bag) {
+    const item = document.createElement("li");
+    const check = document.createElement("input");
+    check.type = "checkbox";
+    check.checked = club.enabled !== false;
+    check.addEventListener("change", () => {
+      club.enabled = check.checked;
+      saveBag();
+      renderCaddie();
+    });
+    const label = document.createElement("label");
+    label.textContent = club.name;
+    const carry = document.createElement("input");
+    carry.type = "number";
+    carry.min = "40";
+    carry.max = "280";
+    carry.step = "5";
+    carry.value = String(Math.round(club.carryM));
+    carry.setAttribute("aria-label", `${club.name} carry in metres`);
+    carry.addEventListener("change", () => {
+      const value = Number(carry.value);
+      if (Number.isFinite(value)) {
+        club.carryM = Math.min(280, Math.max(40, value));
+        carry.value = String(club.carryM);
+        saveBag();
+        renderCaddie();
+      }
+    });
+    item.append(check, label, carry);
+    list.append(item);
+  }
+}
+
+function renderCaddie() {
+  const root = document.getElementById("caddie");
+  if (!root) return;
+  document.getElementById("caddie-distance-label").textContent = `${state.caddieDistance} m`;
+  document.getElementById("caddie-range").value = String(state.caddieDistance);
+  document.getElementById("caddie-minus").disabled = state.caddieDistance <= 50;
+  document.getElementById("caddie-plus").disabled = state.caddieDistance >= 250;
+
+  const current = state.reading && state.reading.current;
+  const windFrom = current && current.direction;
+  const shot = resolvedShot(windFrom);
+  document.getElementById("caddie-dial-needle").setAttribute("transform", `rotate(${shot} 80 80)`);
+  document.getElementById("caddie-shot-cardinal").textContent = cardinal(shot);
+  document.getElementById("caddie-shot-deg").textContent = `${Math.round(shot)}°`;
+  document.getElementById("caddie-shot-phrase").textContent = `toward ${directionPhrase(shot)}`;
+  const dial = document.getElementById("caddie-dial");
+  dial.setAttribute("aria-valuenow", String(Math.round(shot)));
+  dial.setAttribute("aria-valuetext", `${cardinal(shot)}, ${Math.round(shot)} degrees`);
+
+  const headingBtn = document.getElementById("caddie-heading");
+  headingBtn.classList.toggle("is-on", state.caddieHeading);
+  headingBtn.textContent = state.caddieHeading ? "Using phone heading" : "Use phone heading";
+
+  const empty = !(current && current.direction != null && current.speed != null);
+  root.classList.toggle("is-empty", empty);
+  document.getElementById("caddie-empty").hidden = !empty;
+  if (empty) return;
+
+  const advice = caddieAdvise({
+    distanceM: state.caddieDistance,
+    shotToDeg: shot,
+    windFromDeg: current.direction,
+    speedKmh: current.speed,
+    gustKmh: current.gust,
+    bag: localStorage.getItem(BAG_KEY) ? state.bag : null,
+  });
+  document.getElementById("caddie-along").textContent = advice.alongText;
+  document.getElementById("caddie-cross").textContent = advice.crossText;
+  const unit = unitLabel(state.units);
+  const gust = current.gust != null ? `, gusts ${formatSpeed(current.gust, state.units)} ${unit}` : "";
+  document.getElementById("caddie-using").textContent =
+    `Using ${formatSpeed(current.speed, state.units)} ${unit} from ${cardinal(current.direction)}${gust}`;
+  document.getElementById("caddie-plays").textContent = advice.playsLikeText;
+  document.getElementById("caddie-club").textContent = advice.clubText;
+  document.getElementById("caddie-aim").textContent = advice.aimText;
+  document.getElementById("caddie-wind-arrow").setAttribute("transform", `rotate(${advice.windBlowDegOnDial} 55 70)`);
+  const mark = document.getElementById("caddie-aim-mark");
+  if (Math.abs(advice.aimRightM) >= 1) {
+    mark.removeAttribute("hidden");
+    mark.setAttribute("cx", advice.aimRightM > 0 ? "73" : "37");
+  } else {
+    mark.setAttribute("hidden", "");
+  }
+  root.setAttribute("aria-label", `${advice.playsLikeText}. ${advice.clubText}. ${advice.aimText}`);
+}
+
+function shotFromPointer(event, svg) {
+  const ctm = svg.getScreenCTM();
+  let x;
+  let y;
+  if (ctm) {
+    const point = svg.createSVGPoint();
+    point.x = event.clientX;
+    point.y = event.clientY;
+    const local = point.matrixTransform(ctm.inverse());
+    x = local.x;
+    y = local.y;
+  } else {
+    const rect = svg.getBoundingClientRect();
+    x = ((event.clientX - rect.left) / rect.width) * 160;
+    y = ((event.clientY - rect.top) / rect.height) * 160;
+  }
+  return ((Math.atan2(x - 80, 80 - y) * 180) / Math.PI + 360) % 360;
+}
+
+function setupCaddieDial() {
+  const svg = document.getElementById("caddie-dial");
+  let dragging = false;
+  const apply = (event) => {
+    if (state.caddieHeading) return;
+    state.caddieOverrideAim = null;
+    setCaddieShot(shotFromPointer(event, svg));
+  };
+  svg.addEventListener("pointerdown", (event) => {
+    dragging = true;
+    svg.setPointerCapture(event.pointerId);
+    apply(event);
+  });
+  svg.addEventListener("pointermove", (event) => {
+    if (dragging) apply(event);
+  });
+  const stop = () => { dragging = false; };
+  svg.addEventListener("pointerup", stop);
+  svg.addEventListener("pointercancel", stop);
+}
+
+async function toggleCaddieHeading() {
+  if (state.caddieHeading) {
+    state.caddieHeading = false;
+    window.removeEventListener("deviceorientation", onDeviceHeading);
+    renderCaddie();
+    return;
+  }
+  try {
+    if (typeof DeviceOrientationEvent !== "undefined"
+      && typeof DeviceOrientationEvent.requestPermission === "function") {
+      const permission = await DeviceOrientationEvent.requestPermission();
+      if (permission !== "granted") {
+        toast("Compass access was denied.");
+        return;
+      }
+    }
+  } catch {
+    toast("Compass heading isn’t available in this browser.");
+    return;
+  }
+  state.caddieHeading = true;
+  state.caddieOverrideAim = null;
+  window.addEventListener("deviceorientation", onDeviceHeading, true);
+  renderCaddie();
+}
+
+function onDeviceHeading(event) {
+  if (!state.caddieHeading) return;
+  let heading = event.webkitCompassHeading;
+  if (heading == null && event.absolute && event.alpha != null) {
+    heading = (360 - event.alpha) % 360;
+  }
+  if (heading == null || Number.isNaN(Number(heading))) return;
+  setCaddieShot(heading);
+}
+
+function setupCaddie() {
+  loadCaddiePrefs();
+  setupCaddieDial();
+  renderCaddieBag();
+  document.getElementById("caddie-minus").addEventListener("click", () => setCaddieDistance(state.caddieDistance - 5));
+  document.getElementById("caddie-plus").addEventListener("click", () => setCaddieDistance(state.caddieDistance + 5));
+  document.getElementById("caddie-range").addEventListener("input", (event) => setCaddieDistance(event.target.value));
+  document.getElementById("caddie-heading").addEventListener("click", toggleCaddieHeading);
+  document.getElementById("caddie-bag-toggle").addEventListener("click", () => {
+    const panel = document.getElementById("caddie-bag");
+    panel.hidden = !panel.hidden;
+  });
+  document.getElementById("caddie-bag-reset").addEventListener("click", () => {
+    state.bag = DEFAULT_BAG.map((club) => ({ ...club }));
+    saveBag();
+    renderCaddieBag();
+    renderCaddie();
+  });
+  renderCaddie();
+}
+
 function bindEvents() {
   document.getElementById("unit-kmh").addEventListener("click", () => applyUnits("kmh"));
   document.getElementById("unit-kt").addEventListener("click", () => applyUnits("kt"));
@@ -1170,6 +1446,7 @@ function bindEvents() {
   }, 1000);
   setupPullToRefresh();
   setupWakeLock();
+  setupCaddie();
 }
 
 const wakeSupported = "wakeLock" in navigator;

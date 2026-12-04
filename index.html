@@ -282,6 +282,81 @@
         <p id="advice" class="advice"></p>
       </section>
 
+
+      <section class="caddie" id="caddie" aria-labelledby="caddie-title">
+        <h2 id="caddie-title" class="kicker">Caddie</h2>
+        <p class="caddie-lead">Adjust for the wind. This is an estimate, not a ball-flight model.</p>
+
+        <div class="caddie-card">
+          <p class="caddie-label">Target distance</p>
+          <div class="caddie-stepper">
+            <button type="button" id="caddie-minus" aria-label="5 metres shorter">−</button>
+            <p id="caddie-distance-label" class="caddie-distance">100 m</p>
+            <button type="button" id="caddie-plus" aria-label="5 metres longer">+</button>
+          </div>
+          <input id="caddie-range" class="caddie-range" type="range" min="50" max="250" step="5" value="100" aria-label="Target distance in metres">
+        </div>
+
+        <div class="caddie-card">
+          <p class="caddie-label">Shot direction</p>
+          <p class="caddie-hint">The way you’re hitting, not the wind. Drag the dial.</p>
+          <div class="caddie-dir">
+            <svg id="caddie-dial" class="caddie-dial" viewBox="0 0 160 160" role="slider" aria-label="Shot direction" aria-valuemin="0" aria-valuemax="359">
+              <circle cx="80" cy="80" r="70" class="caddie-dial-ring"/>
+              <text x="80" y="22" text-anchor="middle" class="caddie-dial-n">N</text>
+              <text x="148" y="85" text-anchor="middle" class="caddie-dial-letter">E</text>
+              <text x="80" y="152" text-anchor="middle" class="caddie-dial-letter">S</text>
+              <text x="14" y="85" text-anchor="middle" class="caddie-dial-letter">W</text>
+              <g id="caddie-dial-needle" transform="rotate(0 80 80)">
+                <rect x="77.5" y="22" width="5" height="58" rx="2.5"/>
+                <circle cx="80" cy="80" r="4"/>
+              </g>
+            </svg>
+            <div class="caddie-shot-copy">
+              <p id="caddie-shot-cardinal" class="caddie-shot-cardinal">N</p>
+              <p id="caddie-shot-deg" class="caddie-shot-deg">0°</p>
+              <p id="caddie-shot-phrase" class="caddie-shot-phrase">toward the north</p>
+              <button type="button" id="caddie-heading" class="caddie-heading">Use phone heading</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="caddie-card" id="caddie-result">
+          <div class="caddie-result-row">
+            <svg id="caddie-diagram" class="caddie-diagram" viewBox="0 0 110 140" aria-hidden="true">
+              <rect x="0.5" y="0.5" width="109" height="139" rx="12" class="caddie-diagram-bg"/>
+              <line x1="55" y1="22" x2="55" y2="118" class="caddie-shot-line"/>
+              <path d="M55 16 l9 16 h-5 v10 h-8 v-10 h-5 z" class="caddie-flag"/>
+              <circle id="caddie-aim-mark" cx="73" cy="20" r="5" class="caddie-aim-mark" hidden/>
+              <circle cx="55" cy="122" r="4" class="caddie-ball"/>
+              <g id="caddie-wind-arrow" transform="rotate(180 55 70)">
+                <path d="M55 48 l8 16 h-5 v16 h-6 v-16 h-5 z"/>
+              </g>
+              <text x="55" y="108" text-anchor="middle" class="caddie-wind-label">WIND</text>
+            </svg>
+            <div>
+              <p id="caddie-along" class="caddie-meta"></p>
+              <p id="caddie-cross" class="caddie-meta dim"></p>
+              <p id="caddie-using" class="caddie-using"></p>
+            </div>
+          </div>
+          <p class="caddie-kicker sea">Plays like</p>
+          <p id="caddie-plays" class="caddie-answer"></p>
+          <p class="caddie-kicker brass">Club</p>
+          <p id="caddie-club" class="caddie-answer"></p>
+          <p class="caddie-kicker breeze">Aim</p>
+          <p id="caddie-aim" class="caddie-answer"></p>
+          <p id="caddie-empty" class="caddie-empty" hidden>Load the wind first, then the Caddie can adjust the shot.</p>
+        </div>
+
+        <button type="button" id="caddie-bag-toggle" class="caddie-bag-toggle">My bag (optional)</button>
+        <div id="caddie-bag" class="caddie-bag" hidden>
+          <p class="caddie-hint">Carries in metres. Untick a club to skip it.</p>
+          <ul id="caddie-bag-list" class="caddie-bag-list"></ul>
+          <button type="button" id="caddie-bag-reset" class="caddie-bag-reset">Reset to defaults</button>
+        </div>
+      </section>
+
       <section class="rain" aria-labelledby="rain-title">
         <h2 id="rain-title" class="kicker">Rain</h2>
         <div id="rain"></div>

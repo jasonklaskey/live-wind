@@ -285,3 +285,201 @@ export function weatherScene(code, isDay, windKmh) {
   else scene = day ? "cloudy" : "overcast";
   return { scene, windy: Number(windKmh) >= WINDY_KMH, isDay: day };
 }
+
+/**
+ * Wind-adjust a golf shot (Caddie).
+ *
+ * Wind direction is meteorological: degrees FROM which the wind blows (0 = north).
+ * Shot bearing is the direction the ball is struck TO (0 = north, clockwise).
+ *
+ * Components, with relative = wrap180(windFromDeg − shotToDeg):
+ *   headwindKmh       = speed * cos(relative)   // + into the wind, − tailwind
+ *   crossFromRightKmh = speed * sin(relative)   // + from the player's right
+ *
+ * So a 20 km/h wind from dead ahead is +20 headwind, and a 20 km/h wind from
+ * the player's right is +20 cross-from-right.
+ *
+ * Plays-like distance (rule of thumb, not a ball-flight model):
+ *   Headwind adds about 1% of carry per 1 km/h.
+ *   Tailwind subtracts about 0.5% of carry per 1 km/h.
+ *   The along-shot component is capped at ±35 km/h (about +35% / −17.5%).
+ *
+ * Aim offset:
+ *   About 0.18 m of sideways drift per 1 km/h of crosswind, per 100 m of carry,
+ *   scaled to the target distance.
+ *   Wind from the right blows the ball left, so you aim to the right of the flag
+ *   (positive aimRightM).
+ *
+ * Gusts (if given) are run through the same formulas to produce a range.
+ */
+export const CADDIE = {
+  headwindPctPerKmh: 0.01,
+  tailwindPctPerKmh: 0.005,
+  alongCapKmh: 35,
+  driftMetresPerKmhPer100m: 0.18,
+  clubGapM: 12,
+  minDistanceM: 50,
+  maxDistanceM: 250,
+};
+
+export const DEFAULT_BAG = [
+  { id: "Dr", name: "Driver", carryM: 220, enabled: true },
+  { id: "3W", name: "3-wood", carryM: 200, enabled: true },
+  { id: "5W", name: "5-wood", carryM: 185, enabled: true },
+  { id: "4H", name: "4-hybrid", carryM: 175, enabled: true },
+  { id: "5I", name: "5-iron", carryM: 160, enabled: true },
+  { id: "6I", name: "6-iron", carryM: 150, enabled: true },
+  { id: "7I", name: "7-iron", carryM: 140, enabled: true },
+  { id: "8I", name: "8-iron", carryM: 130, enabled: true },
+  { id: "9I", name: "9-iron", carryM: 120, enabled: true },
+  { id: "PW", name: "Pitching wedge", carryM: 110, enabled: true },
+  { id: "GW", name: "Gap wedge", carryM: 100, enabled: true },
+  { id: "SW", name: "Sand wedge", carryM: 85, enabled: true },
+  { id: "LW", name: "Lob wedge", carryM: 70, enabled: true },
+];
+
+export function wrap180(degrees) {
+  let d = ((Number(degrees) % 360) + 360) % 360;
+  if (d >= 180) d -= 360;
+  return d;
+}
+
+export function playsLikeDistance(distanceM, headwindKmh) {
+  const along = Math.min(Math.max(headwindKmh, -CADDIE.alongCapKmh), CADDIE.alongCapKmh);
+  const factor = along >= 0
+    ? 1 + CADDIE.headwindPctPerKmh * along
+    : 1 + CADDIE.tailwindPctPerKmh * along;
+  return distanceM * factor;
+}
+
+export function aimRightMetres(distanceM, crossFromRightKmh) {
+  // Wind from the right (positive) drifts the ball left, so aim right.
+  return crossFromRightKmh * CADDIE.driftMetresPerKmhPer100m * (distanceM / 100);
+}
+
+function metresLabel(metres) {
+  return `${Math.round(metres)} m`;
+}
+
+function closestClub(bag, metres) {
+  if (!bag.length) return null;
+  return bag.reduce((best, club) => (
+    Math.abs(club.carryM - metres) < Math.abs(best.carryM - metres) ? club : best
+  ));
+}
+
+function playsLikeText(metres, gust) {
+  const base = `Plays like ${metresLabel(metres)}`;
+  if (gust != null && Math.abs(gust - metres) >= 1) {
+    return gust > metres
+      ? `${base}, gusts up to ${metresLabel(gust)}`
+      : `${base}, gusts down to ${metresLabel(gust)}`;
+  }
+  return `${base} (estimate)`;
+}
+
+function clubText(distanceM, playsLikeM, bag) {
+  if (bag.length >= 2) {
+    const stock = closestClub(bag, distanceM);
+    const play = closestClub(bag, playsLikeM);
+    const stockIndex = bag.indexOf(stock);
+    const playIndex = bag.indexOf(play);
+    const steps = playIndex - stockIndex;
+    const playName = `${play.name} (${metresLabel(play.carryM)})`;
+    if (steps === 0) return `Same club: hit your ${playName}`;
+    const verb = steps > 0 ? `Club up ${steps}` : `Club down ${Math.abs(steps)}`;
+    return `${verb}: hit your ${playName}`;
+  }
+  const stepCount = Math.round((playsLikeM - distanceM) / CADDIE.clubGapM);
+  if (stepCount === 0) return `Same club: it should play about ${metresLabel(playsLikeM)}`;
+  const verb = stepCount > 0 ? `Club up ${stepCount}` : `Club down ${Math.abs(stepCount)}`;
+  return `${verb}: hit your ${metresLabel(playsLikeM)} club`;
+}
+
+function aimText(aimRightM, gustAimRightM) {
+  const side = (metres) => {
+    const rounded = Math.round(Math.abs(metres));
+    if (rounded < 1) return "Hold your line";
+    const dir = metres > 0 ? "right" : "left";
+    return `Aim about ${rounded} m ${dir} of the flag`;
+  };
+  const base = side(aimRightM);
+  if (
+    gustAimRightM == null
+    || Math.abs(gustAimRightM) - Math.abs(aimRightM) < 1
+    || Math.round(Math.abs(gustAimRightM)) < 1
+  ) {
+    return base;
+  }
+  const rounded = Math.round(Math.abs(gustAimRightM));
+  const dir = gustAimRightM > 0 ? "right" : "left";
+  if (base.startsWith("Hold")) return `Gusts: aim about ${rounded} m ${dir} of the flag`;
+  return `${base} (gusts up to ${rounded} m ${dir})`;
+}
+
+function alongText(headwind) {
+  const rounded = Math.round(Math.abs(headwind));
+  if (rounded < 1) return "No headwind or tailwind";
+  return headwind > 0 ? `${rounded} km/h headwind` : `${rounded} km/h tailwind`;
+}
+
+function crossText(cross) {
+  const rounded = Math.round(Math.abs(cross));
+  if (rounded < 1) return "No crosswind";
+  const from = cross > 0 ? "right" : "left";
+  return `${rounded} km/h from the ${from}`;
+}
+
+/** The one documented wind-adjust function. Speeds are in km/h, distance in metres. */
+export function caddieAdvise({
+  distanceM,
+  shotToDeg,
+  windFromDeg,
+  speedKmh,
+  gustKmh = null,
+  bag = null,
+} = {}) {
+  const distance = Math.min(Math.max(Number(distanceM) || 0, CADDIE.minDistanceM), CADDIE.maxDistanceM);
+  const relative = wrap180(windFromDeg - shotToDeg);
+  const rad = (relative * Math.PI) / 180;
+  const headwind = speedKmh * Math.cos(rad);
+  const cross = speedKmh * Math.sin(rad);
+  const playsLike = playsLikeDistance(distance, headwind);
+  const aimRight = aimRightMetres(distance, cross);
+
+  let gustPlays = null;
+  let gustAim = null;
+  let gustHead = null;
+  let gustCross = null;
+  if (gustKmh != null && Number.isFinite(gustKmh) && gustKmh > speedKmh + 0.5) {
+    gustHead = gustKmh * Math.cos(rad);
+    gustCross = gustKmh * Math.sin(rad);
+    gustPlays = playsLikeDistance(distance, gustHead);
+    gustAim = aimRightMetres(distance, gustCross);
+  }
+
+  const clubs = (Array.isArray(bag) ? bag : [])
+    .filter((club) => club && club.enabled !== false)
+    .slice()
+    .sort((a, b) => a.carryM - b.carryM);
+
+  return {
+    distanceM: distance,
+    shotToDeg,
+    relativeDeg: relative,
+    headwindKmh: headwind,
+    crossFromRightKmh: cross,
+    playsLikeM: playsLike,
+    playsLikeGustM: gustPlays,
+    aimRightM: aimRight,
+    aimRightGustM: gustAim,
+    gustHeadwindKmh: gustHead,
+    gustCrossFromRightKmh: gustCross,
+    playsLikeText: playsLikeText(playsLike, gustPlays),
+    clubText: clubText(distance, playsLike, clubs),
+    aimText: aimText(aimRight, gustAim),
+    alongText: alongText(headwind),
+    crossText: crossText(cross),
+    windBlowDegOnDial: wrap180(relative + 180),
+  };
+}
