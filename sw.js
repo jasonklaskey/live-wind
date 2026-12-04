@@ -1,4 +1,4 @@
-const CACHE = "livewind-shell-v5";
+const CACHE = "livewind-shell-v7";
 
 const FILES = [
   "./",

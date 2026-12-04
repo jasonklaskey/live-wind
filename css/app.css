@@ -114,14 +114,15 @@ a { color: var(--sea); text-underline-offset: 2px; }
   overflow-y: auto;
   overscroll-behavior-y: contain;
   -webkit-overflow-scrolling: touch;
+  position: relative;
+  z-index: 1;
   padding:
     calc(10px + env(safe-area-inset-top))
     calc(18px + env(safe-area-inset-right))
     calc(18px + env(safe-area-inset-bottom))
     calc(18px + env(safe-area-inset-left));
   background:
-    radial-gradient(120% 42% at 50% -8%, rgba(143, 227, 210, 0.1), transparent 46%),
-    var(--bg);
+    radial-gradient(120% 42% at 50% -8%, rgba(143, 227, 210, 0.1), transparent 46%);
 }
 
 @media (min-width: 560px) {
@@ -438,7 +439,7 @@ h1 {
 
 #wedge { fill: var(--wind); opacity: 0.32; }
 
-#arrow { fill: var(--wind); }
+#arrow { fill: var(--wind); stroke: #071116; stroke-width: 2; stroke-linejoin: round; filter: drop-shadow(0 0 6px rgba(0,0,0,0.5)); }
 
 .readout {
   position: absolute;
@@ -921,9 +922,91 @@ h1 {
   .cardinal { font-size: 40px; }
 }
 
+.wx-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.15;
+}
+
+.wx-bg[data-wx="sunny"] { opacity: 0.16; }
+.wx-bg[data-wx="night"] { opacity: 0.18; }
+.wx-bg[data-wx="cloudy"] { opacity: 0.14; }
+.wx-bg[data-wx="overcast"] { opacity: 0.13; }
+.wx-bg[data-wx="fog"] { opacity: 0.16; }
+.wx-bg[data-wx="drizzle"] { opacity: 0.14; }
+.wx-bg[data-wx="rain"] { opacity: 0.15; }
+.wx-bg[data-wx="thunder"] { opacity: 0.16; }
+
+.wx-scene {
+  display: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wx-bg[data-wx="sunny"] .wx-sunny,
+.wx-bg[data-wx="night"] .wx-night,
+.wx-bg[data-wx="cloudy"] .wx-cloudy,
+.wx-bg[data-wx="overcast"] .wx-overcast,
+.wx-bg[data-wx="fog"] .wx-fog,
+.wx-bg[data-wx="drizzle"] .wx-drizzle,
+.wx-bg[data-wx="rain"] .wx-rain,
+.wx-bg[data-wx="thunder"] .wx-thunder,
+.wx-bg[data-wind="1"] .wx-wind {
+  display: block;
+}
+
+.wx-bg[data-day="0"] .wx-day-only,
+.wx-bg[data-day="1"] .wx-night-only {
+  display: none;
+}
+
+.wx-precip-drizzle {
+  animation: wx-fall 2.4s linear infinite;
+}
+
+.wx-precip-rain {
+  animation: wx-fall 1.15s linear infinite;
+}
+
+.wx-bolt {
+  transform-origin: 310px 86px;
+  animation: wx-flash 5.5s ease-in-out infinite;
+}
+
+.wx-wind-lines {
+  animation: wx-drift 14s ease-in-out infinite alternate;
+}
+
+@keyframes wx-fall {
+  from { transform: translateY(0); }
+  to { transform: translateY(844px); }
+}
+
+@keyframes wx-flash {
+  0%, 86%, 100% { opacity: 0.62; }
+  88% { opacity: 1; }
+  90% { opacity: 0.35; }
+  92% { opacity: 0.95; }
+  95% { opacity: 0.62; }
+}
+
+@keyframes wx-drift {
+  from { transform: translateX(-6%); }
+  to { transform: translateX(6%); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   #needle,
   .toast,
   .refresh-icon,
   .switch-knob { transition: none; animation: none; }
+  .wx-precip-drizzle,
+  .wx-precip-rain,
+  .wx-bolt,
+  .wx-wind-lines { animation: none; }
 }

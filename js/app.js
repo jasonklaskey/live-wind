@@ -18,6 +18,7 @@ import {
   nearestCourse,
   filterCourses,
   groupByProvince,
+  weatherScene,
 } from "./wind.js";
 
 const FAV_KEY = "livewind.favourites";
@@ -177,7 +178,7 @@ function drawRose() {
     rose.append(label);
   }
   needle.append(svgEl("path", { id: "wedge", d: wedgePath() }));
-  needle.append(svgEl("polygon", { id: "arrow", points: "160,14 169,34 160,28 151,34" }));
+  needle.append(svgEl("polygon", { id: "arrow", points: "160,0 186,60 160,45 134,60" }));
 }
 
 function setNeedle(deg) {
@@ -251,7 +252,7 @@ async function fetchWind(lat, lon, signal) {
   const url = new URL(METEO_FORECAST);
   url.searchParams.set("latitude", Number(lat).toFixed(4));
   url.searchParams.set("longitude", Number(lon).toFixed(4));
-  url.searchParams.set("current", "wind_speed_10m,wind_direction_10m,wind_gusts_10m");
+  url.searchParams.set("current", "wind_speed_10m,wind_direction_10m,wind_gusts_10m,weather_code,is_day");
   url.searchParams.set("hourly", "wind_speed_10m,wind_direction_10m,wind_gusts_10m,precipitation_probability,precipitation");
   url.searchParams.set("wind_speed_unit", "kmh");
   url.searchParams.set("timezone", "auto");
@@ -281,6 +282,8 @@ async function fetchWind(lat, lon, signal) {
       speed: data.current.wind_speed_10m,
       direction: data.current.wind_direction_10m,
       gust: data.current.wind_gusts_10m,
+      weatherCode: data.current.weather_code ?? null,
+      isDay: data.current.is_day ?? null,
     },
     hours,
     latitude: lat,
@@ -902,6 +905,67 @@ function renderRain() {
   }
 }
 
+const WX_OVERRIDE = {
+  sunny: { scene: "sunny", windy: false, isDay: true },
+  clear: { scene: "sunny", windy: false, isDay: true },
+  day: { scene: "sunny", windy: false, isDay: true },
+  night: { scene: "night", windy: false, isDay: false },
+  "clear-night": { scene: "night", windy: false, isDay: false },
+  cloudy: { scene: "cloudy", windy: false, isDay: true },
+  "partly-cloudy": { scene: "cloudy", windy: false, isDay: true },
+  partly: { scene: "cloudy", windy: false, isDay: true },
+  "cloudy-night": { scene: "cloudy", windy: false, isDay: false },
+  overcast: { scene: "overcast", windy: false, isDay: true },
+  fog: { scene: "fog", windy: false, isDay: true },
+  mist: { scene: "fog", windy: false, isDay: true },
+  drizzle: { scene: "drizzle", windy: false, isDay: true },
+  rain: { scene: "rain", windy: false, isDay: true },
+  thunder: { scene: "thunder", windy: false, isDay: true },
+  thunderstorm: { scene: "thunder", windy: false, isDay: true },
+  storm: { scene: "thunder", windy: false, isDay: true },
+  wind: { scene: "cloudy", windy: true, isDay: true },
+  windy: { scene: "cloudy", windy: true, isDay: true },
+};
+
+function readWxOverride() {
+  try {
+    const raw = new URLSearchParams(window.location.search).get("wx");
+    if (!raw) return null;
+    return WX_OVERRIDE[raw.trim().toLowerCase()] || null;
+  } catch {
+    return null;
+  }
+}
+
+const wxOverride = readWxOverride();
+
+function renderWeatherBg() {
+  const root = document.getElementById("wx-bg");
+  if (!root) return;
+  let scene = "";
+  let windy = false;
+  let isDay = true;
+  if (wxOverride) {
+    scene = wxOverride.scene;
+    windy = wxOverride.windy;
+    isDay = wxOverride.isDay;
+  } else if (state.reading && state.reading.current) {
+    const mapped = weatherScene(
+      state.reading.current.weatherCode,
+      state.reading.current.isDay,
+      state.reading.current.speed,
+    );
+    scene = mapped.scene;
+    windy = mapped.windy;
+    isDay = mapped.isDay;
+  }
+  root.dataset.wx = scene;
+  root.dataset.wind = windy ? "1" : "0";
+  root.dataset.day = isDay ? "1" : "0";
+}
+
+renderWeatherBg();
+
 function render() {
   renderRefresh();
   renderPlace();
@@ -910,6 +974,7 @@ function render() {
   renderRain();
   renderOutlook();
   renderStatus();
+  renderWeatherBg();
 }
 
 function starIcon() {

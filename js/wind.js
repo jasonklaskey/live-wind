@@ -264,3 +264,24 @@ export function groupByProvince(courses) {
       courses: groups.get(province).slice().sort((a, b) => a.name.localeCompare(b.name, "en")),
     }));
 }
+
+
+/** WMO weather codes to a watermark scene. Wind streaks appear from 28 km/h. */
+export const WINDY_KMH = 28;
+
+export function weatherScene(code, isDay, windKmh) {
+  const n = Number(code);
+  const day = isDay === 1 || isDay === true;
+  let scene;
+  if (!Number.isFinite(n)) scene = day ? "sunny" : "night";
+  else if (n === 0 || n === 1) scene = day ? "sunny" : "night";
+  else if (n === 2) scene = "cloudy";
+  else if (n === 3) scene = "overcast";
+  else if (n === 45 || n === 48) scene = "fog";
+  else if (n === 51 || n === 53 || n === 55 || n === 56 || n === 57) scene = "drizzle";
+  else if (n === 61 || n === 63 || n === 65 || n === 66 || n === 67 || n === 80 || n === 81 || n === 82) scene = "rain";
+  else if (n === 71 || n === 73 || n === 75 || n === 77 || n === 85 || n === 86) scene = "overcast";
+  else if (n === 95 || n === 96 || n === 99) scene = "thunder";
+  else scene = day ? "cloudy" : "overcast";
+  return { scene, windy: Number(windKmh) >= WINDY_KMH, isDay: day };
+}
