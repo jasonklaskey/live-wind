@@ -1,0 +1,2330 @@
+[
+  {
+    "id": "way/110105889",
+    "name": "Alexander Country Club",
+    "town": "KuGompo City",
+    "province": "Eastern Cape",
+    "lat": -33.04647,
+    "lon": 27.85835
+  },
+  {
+    "id": "way/108610285",
+    "name": "Alexandra Golf Course",
+    "town": "Alexandria",
+    "province": "Eastern Cape",
+    "lat": -33.65106,
+    "lon": 26.39719
+  },
+  {
+    "id": "way/217139262",
+    "name": "Barkly East Golf Club",
+    "town": "Ekhepini",
+    "province": "Eastern Cape",
+    "lat": -30.96857,
+    "lon": 27.60802
+  },
+  {
+    "id": "way/193120151",
+    "name": "Bedford Golf Course",
+    "town": "Bedford",
+    "province": "Eastern Cape",
+    "lat": -32.67924,
+    "lon": 26.1
+  },
+  {
+    "id": "relation/15862667",
+    "name": "Belmont Valley Golf Course",
+    "town": "Makhanda",
+    "province": "Eastern Cape",
+    "lat": -33.3201,
+    "lon": 26.61073
+  },
+  {
+    "id": "node/1804088855",
+    "name": "Bushman Sands Golf Course & Hotel",
+    "town": "Alicedale",
+    "province": "Eastern Cape",
+    "lat": -33.31538,
+    "lon": 26.08235
+  },
+  {
+    "id": "way/418324458",
+    "name": "Cradock Golf Club",
+    "town": "Nxuba",
+    "province": "Eastern Cape",
+    "lat": -32.14564,
+    "lon": 25.62294
+  },
+  {
+    "id": "relation/20603806",
+    "name": "East London Golf Course",
+    "town": "KuGompo City",
+    "province": "Eastern Cape",
+    "lat": -33.00012,
+    "lon": 27.93485
+  },
+  {
+    "id": "node/10736633016",
+    "name": "Fynbos Golf & Country Estate",
+    "town": "Oubosstrand",
+    "province": "Eastern Cape",
+    "lat": -34.07033,
+    "lon": 24.23268
+  },
+  {
+    "id": "way/131891232",
+    "name": "Graaf Reinet",
+    "town": "Robert Sobukwe Town",
+    "province": "Eastern Cape",
+    "lat": -32.29462,
+    "lon": 24.54923
+  },
+  {
+    "id": "way/217210748",
+    "name": "Humansdorp Golf Club",
+    "town": "Humansdorp",
+    "province": "Eastern Cape",
+    "lat": -33.99478,
+    "lon": 24.75191
+  },
+  {
+    "id": "way/4306573",
+    "name": "Humewood Golf Course",
+    "town": "Gqeberha",
+    "province": "Eastern Cape",
+    "lat": -33.99959,
+    "lon": 25.67858
+  },
+  {
+    "id": "way/107466475",
+    "name": "Jeffreys Bay Golf Club",
+    "town": "Jeffreys Bay",
+    "province": "Eastern Cape",
+    "lat": -34.03976,
+    "lon": 24.91879
+  },
+  {
+    "id": "way/640965158",
+    "name": "Katberg Eco Golf Estate",
+    "town": "Seymour",
+    "province": "Eastern Cape",
+    "lat": -32.4938,
+    "lon": 26.68008
+  },
+  {
+    "id": "way/1227218939",
+    "name": "Kei Mouth Golf Course",
+    "town": "Khula Dharma",
+    "province": "Eastern Cape",
+    "lat": -32.69451,
+    "lon": 28.36691
+  },
+  {
+    "id": "way/108878786",
+    "name": "King William’s Town Golf Course",
+    "town": "Qonce",
+    "province": "Eastern Cape",
+    "lat": -32.89317,
+    "lon": 27.41472
+  },
+  {
+    "id": "way/109849522",
+    "name": "Kirkwood Golf Course",
+    "town": "Nqweba",
+    "province": "Eastern Cape",
+    "lat": -33.3936,
+    "lon": 25.45227
+  },
+  {
+    "id": "way/1577404856",
+    "name": "Kragga Kamma Golf Club",
+    "town": "Bethelsdorp",
+    "province": "Eastern Cape",
+    "lat": -33.97806,
+    "lon": 25.45466
+  },
+  {
+    "id": "relation/17245579",
+    "name": "Little Walmer Golf Club",
+    "town": "Gqeberha",
+    "province": "Eastern Cape",
+    "lat": -33.97387,
+    "lon": 25.5734
+  },
+  {
+    "id": "way/217155064",
+    "name": "Maclear Golf Club",
+    "town": "Nqanqarhu",
+    "province": "Eastern Cape",
+    "lat": -31.06486,
+    "lon": 28.33478
+  },
+  {
+    "id": "way/350460170",
+    "name": "Matatiele Golf Club",
+    "town": "Matatiele",
+    "province": "Eastern Cape",
+    "lat": -30.3345,
+    "lon": 28.79652
+  },
+  {
+    "id": "way/104788084",
+    "name": "Mthatha Country Club",
+    "town": "Mthatha",
+    "province": "Eastern Cape",
+    "lat": -31.58734,
+    "lon": 28.77362
+  },
+  {
+    "id": "way/4018629",
+    "name": "Port Elizabeth Golf Course",
+    "town": "Gqeberha",
+    "province": "Eastern Cape",
+    "lat": -33.95878,
+    "lon": 25.58108
+  },
+  {
+    "id": "node/707580239",
+    "name": "Queenstown Golf Club",
+    "town": "Komani",
+    "province": "Eastern Cape",
+    "lat": -31.89987,
+    "lon": 26.88948
+  },
+  {
+    "id": "way/29064948",
+    "name": "Royal Port Alfred Golf Club",
+    "town": "Port Alfred",
+    "province": "Eastern Cape",
+    "lat": -33.60777,
+    "lon": 26.88332
+  },
+  {
+    "id": "way/27613133",
+    "name": "Shark River Golf Club",
+    "town": "Gqeberha",
+    "province": "Eastern Cape",
+    "lat": -33.98719,
+    "lon": 25.62431
+  },
+  {
+    "id": "relation/6221512",
+    "name": "St Francis Bay Golf Club",
+    "town": "Jeffreys Bay",
+    "province": "Eastern Cape",
+    "lat": -34.16004,
+    "lon": 24.8273
+  },
+  {
+    "id": "way/171726676",
+    "name": "Tsitsikamma Coastal Golf Estate",
+    "town": "Joubertina",
+    "province": "Eastern Cape",
+    "lat": -34.00658,
+    "lon": 23.89465
+  },
+  {
+    "id": "way/29427309",
+    "name": "Uitenhage Golf Course",
+    "town": "Kariega",
+    "province": "Eastern Cape",
+    "lat": -33.74427,
+    "lon": 25.41691
+  },
+  {
+    "id": "relation/4857247",
+    "name": "Walmer Golf Course",
+    "town": "Port Elizabeth",
+    "province": "Eastern Cape",
+    "lat": -33.99403,
+    "lon": 25.57056
+  },
+  {
+    "id": "way/340684668",
+    "name": "Wedgewood Park Country Club",
+    "town": "KwaNobuhle",
+    "province": "Eastern Cape",
+    "lat": -33.90513,
+    "lon": 25.3891
+  },
+  {
+    "id": "way/110098980",
+    "name": "West Bank Golf Course",
+    "town": "KuGompo City",
+    "province": "Eastern Cape",
+    "lat": -33.04037,
+    "lon": 27.89438
+  },
+  {
+    "id": "way/219059647",
+    "name": "Wild Coast Sun Country Club",
+    "town": "Port Edward",
+    "province": "Eastern Cape",
+    "lat": -31.08355,
+    "lon": 30.17893
+  },
+  {
+    "id": "way/218219803",
+    "name": "Bethulie Golf Club",
+    "town": "Bethulie",
+    "province": "Free State",
+    "lat": -30.49803,
+    "lon": 25.96344
+  },
+  {
+    "id": "way/7792831",
+    "name": "Bloemfontein Golf Club",
+    "town": "Bloemfontein",
+    "province": "Free State",
+    "lat": -29.12165,
+    "lon": 26.25258
+  },
+  {
+    "id": "way/1086728648",
+    "name": "Disused Warden Golf Course",
+    "town": "Warden",
+    "province": "Free State",
+    "lat": -27.84863,
+    "lon": 28.95555
+  },
+  {
+    "id": "way/662279859",
+    "name": "Jagersfontein Golf Course",
+    "town": "Jagersfontein",
+    "province": "Free State",
+    "lat": -29.75152,
+    "lon": 25.43415
+  },
+  {
+    "id": "node/694338797",
+    "name": "Koffiefontein Golf Club",
+    "town": "Koffiefontein",
+    "province": "Free State",
+    "lat": -29.41104,
+    "lon": 25.00015
+  },
+  {
+    "id": "way/378935096",
+    "name": "Kragbron Golf Course (Closed)",
+    "town": "Sasolburg",
+    "province": "Free State",
+    "lat": -26.93202,
+    "lon": 27.91232
+  },
+  {
+    "id": "way/430290995",
+    "name": "Kroonstad Correctional Services Golf Club",
+    "town": "Kroonstad",
+    "province": "Free State",
+    "lat": -27.62152,
+    "lon": 27.23685
+  },
+  {
+    "id": "way/29648420",
+    "name": "Oppenheimer Golf Course",
+    "town": "Bronville",
+    "province": "Free State",
+    "lat": -28.01353,
+    "lon": 26.77824
+  },
+  {
+    "id": "way/376869629",
+    "name": "President Brand Mashie",
+    "town": "Welkom",
+    "province": "Free State",
+    "lat": -28.02133,
+    "lon": 26.77001
+  },
+  {
+    "id": "way/209554052",
+    "name": "Reitz Golf Club",
+    "town": "Reitz",
+    "province": "Free State",
+    "lat": -27.7882,
+    "lon": 28.43879
+  },
+  {
+    "id": "way/179296425",
+    "name": "Sandriver Golf Course",
+    "town": "Harmony",
+    "province": "Free State",
+    "lat": -28.0926,
+    "lon": 26.87179
+  },
+  {
+    "id": "way/374784092",
+    "name": "Unicorn Golf Course",
+    "town": "Welkom",
+    "province": "Free State",
+    "lat": -27.99421,
+    "lon": 26.70598
+  },
+  {
+    "id": "way/376870566",
+    "name": "Welkom Mashie",
+    "town": "Welkom",
+    "province": "Free State",
+    "lat": -27.94186,
+    "lon": 26.75702
+  },
+  {
+    "id": "way/4303211",
+    "name": "Akasia Golf Course",
+    "town": "Akasia",
+    "province": "Gauteng",
+    "lat": -25.66038,
+    "lon": 28.14137
+  },
+  {
+    "id": "way/4348033",
+    "name": "Benoni Country Club",
+    "town": "Benoni",
+    "province": "Gauteng",
+    "lat": -26.16493,
+    "lon": 28.34261
+  },
+  {
+    "id": "way/4350489",
+    "name": "Benoni Lake Club",
+    "town": "Benoni",
+    "province": "Gauteng",
+    "lat": -26.18326,
+    "lon": 28.29649
+  },
+  {
+    "id": "way/12785290",
+    "name": "Blue Course",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.15041,
+    "lon": 28.11506
+  },
+  {
+    "id": "way/182408103",
+    "name": "Blyvooruitzicht Gold Club (Abandoned)",
+    "town": "Carletonville",
+    "province": "Gauteng",
+    "lat": -26.40704,
+    "lon": 27.39396
+  },
+  {
+    "id": "way/395459414",
+    "name": "Bryanston Country Club",
+    "town": "Randburg",
+    "province": "Gauteng",
+    "lat": -26.0601,
+    "lon": 28.00719
+  },
+  {
+    "id": "way/433820430",
+    "name": "Bryntirion Golf Course",
+    "town": "Pretoria",
+    "province": "Gauteng",
+    "lat": -25.74119,
+    "lon": 28.23354
+  },
+  {
+    "id": "way/23802298",
+    "name": "CMR",
+    "town": "Soweto",
+    "province": "Gauteng",
+    "lat": -26.18864,
+    "lon": 27.94072
+  },
+  {
+    "id": "way/1557634634",
+    "name": "Copperleaf, The Els Club",
+    "town": "Diepsloot",
+    "province": "Gauteng",
+    "lat": -25.87606,
+    "lon": 28.04636
+  },
+  {
+    "id": "way/4342175",
+    "name": "Country Club Johannesburg - Woodmead",
+    "town": "Sandton",
+    "province": "Gauteng",
+    "lat": -26.05151,
+    "lon": 28.07774
+  },
+  {
+    "id": "way/53004480",
+    "name": "Crown Mines Country Club",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.23904,
+    "lon": 27.99129
+  },
+  {
+    "id": "relation/21444399",
+    "name": "Dainfern Golf Course",
+    "town": "Diepsloot",
+    "province": "Gauteng",
+    "lat": -25.98482,
+    "lon": 27.99788
+  },
+  {
+    "id": "way/438538444",
+    "name": "Daveyton Golf Club",
+    "town": "Brakpan",
+    "province": "Gauteng",
+    "lat": -26.1269,
+    "lon": 28.44154
+  },
+  {
+    "id": "way/434887154",
+    "name": "Eagle Canyon Golf Course",
+    "town": "Roodepoort",
+    "province": "Gauteng",
+    "lat": -26.08964,
+    "lon": 27.9162
+  },
+  {
+    "id": "relation/19820891",
+    "name": "East Championship Course",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.14993,
+    "lon": 28.11108
+  },
+  {
+    "id": "way/1573161116",
+    "name": "Ebotse Golf & Country Estate",
+    "town": "Benoni",
+    "province": "Gauteng",
+    "lat": -26.14843,
+    "lon": 28.34972
+  },
+  {
+    "id": "way/13738869",
+    "name": "ERPM Golf Course",
+    "town": "Boksburg",
+    "province": "Gauteng",
+    "lat": -26.19813,
+    "lon": 28.23262
+  },
+  {
+    "id": "relation/6947401",
+    "name": "Germiston Golf Course",
+    "town": "Germiston",
+    "province": "Gauteng",
+    "lat": -26.23363,
+    "lon": 28.14752
+  },
+  {
+    "id": "way/12785152",
+    "name": "Glendower",
+    "town": "Germiston",
+    "province": "Gauteng",
+    "lat": -26.15582,
+    "lon": 28.13964
+  },
+  {
+    "id": "way/23300327",
+    "name": "Glenvista Country Club",
+    "town": "Alberton",
+    "province": "Gauteng",
+    "lat": -26.28032,
+    "lon": 28.0586
+  },
+  {
+    "id": "way/396384277",
+    "name": "Golf Village Momentum",
+    "town": "Irene",
+    "province": "Gauteng",
+    "lat": -25.86662,
+    "lon": 28.20213
+  },
+  {
+    "id": "way/1106920189",
+    "name": "Heidelberg Golf Club",
+    "town": "Heidelberg",
+    "province": "Gauteng",
+    "lat": -26.50945,
+    "lon": 28.37938
+  },
+  {
+    "id": "way/4302215",
+    "name": "Hillside Golf Course",
+    "town": "Akasia",
+    "province": "Gauteng",
+    "lat": -25.68131,
+    "lon": 28.15387
+  },
+  {
+    "id": "relation/19693512",
+    "name": "Houghton Golf Course",
+    "town": "Rosebank",
+    "province": "Gauteng",
+    "lat": -26.16308,
+    "lon": 28.06941
+  },
+  {
+    "id": "way/135762950",
+    "name": "Irene Golf Course",
+    "town": "Irene",
+    "province": "Gauteng",
+    "lat": -25.88373,
+    "lon": 28.2184
+  },
+  {
+    "id": "way/658989252",
+    "name": "Jackal Creek Golf Estate",
+    "town": "Randburg",
+    "province": "Gauteng",
+    "lat": -26.05669,
+    "lon": 27.92054
+  },
+  {
+    "id": "node/4721919392",
+    "name": "Jim & Jerry's Driving Range",
+    "town": "Roodepoort",
+    "province": "Gauteng",
+    "lat": -26.0729,
+    "lon": 27.85753
+  },
+  {
+    "id": "way/31151943",
+    "name": "Kempton Park Golf Course",
+    "town": "Kempton Park",
+    "province": "Gauteng",
+    "lat": -26.10563,
+    "lon": 28.21671
+  },
+  {
+    "id": "relation/11078020",
+    "name": "Killarney Country Club",
+    "town": "Rosebank",
+    "province": "Gauteng",
+    "lat": -26.15352,
+    "lon": 28.05855
+  },
+  {
+    "id": "way/41492633",
+    "name": "Kimiad",
+    "town": "Irene",
+    "province": "Gauteng",
+    "lat": -25.81961,
+    "lon": 28.29869
+  },
+  {
+    "id": "way/24382469",
+    "name": "Krugersdorp Golf Course",
+    "town": "Krugersdorp",
+    "province": "Gauteng",
+    "lat": -26.08213,
+    "lon": 27.78529
+  },
+  {
+    "id": "way/28768782",
+    "name": "Kyalami Country Club",
+    "town": "Diepsloot",
+    "province": "Gauteng",
+    "lat": -25.9759,
+    "lon": 28.05928
+  },
+  {
+    "id": "way/23680577",
+    "name": "Leewukop Golf Course (Abandoned)",
+    "town": "Midrand",
+    "province": "Gauteng",
+    "lat": -26.01212,
+    "lon": 28.06702
+  },
+  {
+    "id": "way/24635193",
+    "name": "Modderfontein Golf Club",
+    "town": "Kempton Park",
+    "province": "Gauteng",
+    "lat": -26.10471,
+    "lon": 28.16568
+  },
+  {
+    "id": "way/172033092",
+    "name": "Mooipoort Gholf Club",
+    "town": "Mamelodi",
+    "province": "Gauteng",
+    "lat": -25.64994,
+    "lon": 28.31942
+  },
+  {
+    "id": "way/26350159",
+    "name": "Observatory Golf Course",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.17759,
+    "lon": 28.0854
+  },
+  {
+    "id": "relation/21440714",
+    "name": "Parkview Golf Club",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.15909,
+    "lon": 28.01884
+  },
+  {
+    "id": "way/4253236",
+    "name": "Pretoria Country Club",
+    "town": "Pretoria",
+    "province": "Gauteng",
+    "lat": -25.78249,
+    "lon": 28.25404
+  },
+  {
+    "id": "way/168203867",
+    "name": "Pretoria Golf Club",
+    "town": "Pretoria",
+    "province": "Gauteng",
+    "lat": -25.7392,
+    "lon": 28.14567
+  },
+  {
+    "id": "way/302906986",
+    "name": "Pretoria West Golf",
+    "town": "Pretoria West",
+    "province": "Gauteng",
+    "lat": -25.74621,
+    "lon": 28.14308
+  },
+  {
+    "id": "way/791713507",
+    "name": "Randpark Golf Club",
+    "town": "Randburg",
+    "province": "Gauteng",
+    "lat": -26.11433,
+    "lon": 27.96513
+  },
+  {
+    "id": "way/37774167",
+    "name": "Reading Country Club",
+    "town": "Alberton",
+    "province": "Gauteng",
+    "lat": -26.26379,
+    "lon": 28.10529
+  },
+  {
+    "id": "way/23516661",
+    "name": "River Club",
+    "town": "Sandton",
+    "province": "Gauteng",
+    "lat": -26.07967,
+    "lon": 28.03528
+  },
+  {
+    "id": "way/26548404",
+    "name": "Royal Oak Country Club",
+    "town": "Brakpan",
+    "province": "Gauteng",
+    "lat": -26.22308,
+    "lon": 28.35295
+  },
+  {
+    "id": "way/864570503",
+    "name": "Ruimsig Country Club",
+    "town": "Roodepoort",
+    "province": "Gauteng",
+    "lat": -26.08163,
+    "lon": 27.86837
+  },
+  {
+    "id": "relation/18390021",
+    "name": "SAPS Mechanical School Golf Course",
+    "town": "Benoni",
+    "province": "Gauteng",
+    "lat": -26.15882,
+    "lon": 28.30839
+  },
+  {
+    "id": "node/386204109",
+    "name": "Services",
+    "town": "Pretoria",
+    "province": "Gauteng",
+    "lat": -25.78235,
+    "lon": 28.16578
+  },
+  {
+    "id": "relation/21450776",
+    "name": "Silver Lakes golf course",
+    "town": "Mamelodi",
+    "province": "Gauteng",
+    "lat": -25.77234,
+    "lon": 28.37121
+  },
+  {
+    "id": "way/52916300",
+    "name": "Southdowns Country Club",
+    "town": "Alberton",
+    "province": "Gauteng",
+    "lat": -26.31777,
+    "lon": 28.01464
+  },
+  {
+    "id": "way/440473016",
+    "name": "Soweto Country Club",
+    "town": "Soweto",
+    "province": "Gauteng",
+    "lat": -26.27895,
+    "lon": 27.90441
+  },
+  {
+    "id": "way/872204349",
+    "name": "Thatchfield Golf Course",
+    "town": "Centurion",
+    "province": "Gauteng",
+    "lat": -25.89332,
+    "lon": 28.12136
+  },
+  {
+    "id": "relation/22225525",
+    "name": "The Club at Steyn City",
+    "town": "Diepsloot",
+    "province": "Gauteng",
+    "lat": -25.97111,
+    "lon": 27.99006
+  },
+  {
+    "id": "way/208197104",
+    "name": "Venterspost Golf Course (Abandoned)",
+    "town": "Randfontein",
+    "province": "Gauteng",
+    "lat": -26.30435,
+    "lon": 27.64666
+  },
+  {
+    "id": "node/5377703636",
+    "name": "Vodacom World of Golf",
+    "town": "Midrand",
+    "province": "Gauteng",
+    "lat": -26.0432,
+    "lon": 28.09407
+  },
+  {
+    "id": "way/18826619",
+    "name": "Wanderers Golf Course",
+    "town": "Rosebank",
+    "province": "Gauteng",
+    "lat": -26.12945,
+    "lon": 28.05751
+  },
+  {
+    "id": "way/4253235",
+    "name": "Waterkloof Golf Estate",
+    "town": "Pretoria",
+    "province": "Gauteng",
+    "lat": -25.79117,
+    "lon": 28.21923
+  },
+  {
+    "id": "way/433032771",
+    "name": "Waterpan Golf Club",
+    "town": "Lenasia",
+    "province": "Gauteng",
+    "lat": -26.35391,
+    "lon": 27.70216
+  },
+  {
+    "id": "node/5936785758",
+    "name": "Wedge Golf Driving Range",
+    "town": "Muldersdrift",
+    "province": "Gauteng",
+    "lat": -26.03776,
+    "lon": 27.88052
+  },
+  {
+    "id": "way/1449655778",
+    "name": "West Course",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.15632,
+    "lon": 28.1035
+  },
+  {
+    "id": "way/4261725",
+    "name": "Wingatepark Country Club",
+    "town": "Irene",
+    "province": "Gauteng",
+    "lat": -25.83082,
+    "lon": 28.28042
+  },
+  {
+    "id": "way/353523546",
+    "name": "Wits Golf Academy Driving Range",
+    "town": "Johannesburg",
+    "province": "Gauteng",
+    "lat": -26.18983,
+    "lon": 28.02282
+  },
+  {
+    "id": "way/966807848",
+    "name": "Zwartkops Country Club",
+    "town": "Centurion",
+    "province": "Gauteng",
+    "lat": -25.83258,
+    "lon": 28.16368
+  },
+  {
+    "id": "relation/10697998",
+    "name": "Amanzimtoti Country Club",
+    "town": "Umbogintwini",
+    "province": "KwaZulu-Natal",
+    "lat": -30.00852,
+    "lon": 30.92965
+  },
+  {
+    "id": "way/1386292758",
+    "name": "Amatikulu",
+    "town": "Eshowe",
+    "province": "KwaZulu-Natal",
+    "lat": -29.04612,
+    "lon": 31.53614
+  },
+  {
+    "id": "way/1383220757",
+    "name": "Amorello Bush Golf Course",
+    "town": "Hluhluwe",
+    "province": "KwaZulu-Natal",
+    "lat": -27.89727,
+    "lon": 32.3589
+  },
+  {
+    "id": "way/1424740116",
+    "name": "Augasta Ridge Golf Course",
+    "town": "Hillcrest",
+    "province": "KwaZulu-Natal",
+    "lat": -29.78766,
+    "lon": 30.78599
+  },
+  {
+    "id": "way/813968735",
+    "name": "Bluff National Park Golf Course",
+    "town": "Durban",
+    "province": "KwaZulu-Natal",
+    "lat": -29.91896,
+    "lon": 31.01439
+  },
+  {
+    "id": "way/1519588293",
+    "name": "Cato Ridge Country Club",
+    "town": "Mpumalanga",
+    "province": "KwaZulu-Natal",
+    "lat": -29.7478,
+    "lon": 30.59253
+  },
+  {
+    "id": "way/1318321179",
+    "name": "Champagne Resorts Golf Course",
+    "town": "Bergville",
+    "province": "KwaZulu-Natal",
+    "lat": -29.00312,
+    "lon": 29.466
+  },
+  {
+    "id": "way/1318321178",
+    "name": "Champagne Sports Resort",
+    "town": "Bergville",
+    "province": "KwaZulu-Natal",
+    "lat": -29.00858,
+    "lon": 29.46966
+  },
+  {
+    "id": "way/223356604",
+    "name": "Creighton Golf Club",
+    "town": "Ixopo",
+    "province": "KwaZulu-Natal",
+    "lat": -30.02328,
+    "lon": 29.84085
+  },
+  {
+    "id": "way/139843991",
+    "name": "DCC Beachwood Golf Course",
+    "town": "Durban North",
+    "province": "KwaZulu-Natal",
+    "lat": -29.78321,
+    "lon": 31.0509
+  },
+  {
+    "id": "way/25744060",
+    "name": "Durban Country Club Golf Course",
+    "town": "Durban North",
+    "province": "KwaZulu-Natal",
+    "lat": -29.82133,
+    "lon": 31.03458
+  },
+  {
+    "id": "way/403948213",
+    "name": "Empangeni Golf Club",
+    "town": "Empangeni",
+    "province": "KwaZulu-Natal",
+    "lat": -28.74686,
+    "lon": 31.8983
+  },
+  {
+    "id": "way/95632057",
+    "name": "Eshowe Hills",
+    "town": "Eshowe",
+    "province": "KwaZulu-Natal",
+    "lat": -28.89839,
+    "lon": 31.47232
+  },
+  {
+    "id": "relation/8377963",
+    "name": "Felixton Country Club",
+    "town": "Empangeni",
+    "province": "KwaZulu-Natal",
+    "lat": -28.82626,
+    "lon": 31.89264
+  },
+  {
+    "id": "way/1353907983",
+    "name": "Glencoe Correctional Services Golf Club",
+    "town": "Glencoe",
+    "province": "KwaZulu-Natal",
+    "lat": -28.15966,
+    "lon": 30.13951
+  },
+  {
+    "id": "way/124879568",
+    "name": "Golden Horse Driving Range",
+    "town": "Pietermaritzburg",
+    "province": "KwaZulu-Natal",
+    "lat": -29.60869,
+    "lon": 30.40024
+  },
+  {
+    "id": "way/1534283594",
+    "name": "Gowrie Farm Golf Course",
+    "town": "Mooirivier",
+    "province": "KwaZulu-Natal",
+    "lat": -29.36355,
+    "lon": 30.00973
+  },
+  {
+    "id": "way/362721242",
+    "name": "Greytown Country Club",
+    "town": "Greytown",
+    "province": "KwaZulu-Natal",
+    "lat": -29.07524,
+    "lon": 30.59356
+  },
+  {
+    "id": "node/590379721",
+    "name": "Howick Golf Club",
+    "town": "Howick",
+    "province": "KwaZulu-Natal",
+    "lat": -29.4982,
+    "lon": 30.23422
+  },
+  {
+    "id": "way/19982362",
+    "name": "Kloof Country Club",
+    "town": "Kloof",
+    "province": "KwaZulu-Natal",
+    "lat": -29.79818,
+    "lon": 30.82725
+  },
+  {
+    "id": "way/211018557",
+    "name": "Kokstad Golf Club",
+    "town": "Kokstad",
+    "province": "KwaZulu-Natal",
+    "lat": -30.54109,
+    "lon": 29.40898
+  },
+  {
+    "id": "way/1265719256",
+    "name": "Kwabonambi Golf Course",
+    "town": "Richards Bay",
+    "province": "KwaZulu-Natal",
+    "lat": -28.60071,
+    "lon": 32.0791
+  },
+  {
+    "id": "way/95193136",
+    "name": "Ladysmith Golf Course",
+    "town": "uMnambithi",
+    "province": "KwaZulu-Natal",
+    "lat": -28.54383,
+    "lon": 29.76872
+  },
+  {
+    "id": "way/909145947",
+    "name": "Maidstone Golf Club",
+    "town": "oThongathi",
+    "province": "KwaZulu-Natal",
+    "lat": -29.54664,
+    "lon": 31.13353
+  },
+  {
+    "id": "relation/4271942",
+    "name": "Mandini Golf Course",
+    "town": "KwaDukuza",
+    "province": "KwaZulu-Natal",
+    "lat": -29.16303,
+    "lon": 31.41212
+  },
+  {
+    "id": "way/94849756",
+    "name": "Margate Country Club",
+    "town": "Margate",
+    "province": "KwaZulu-Natal",
+    "lat": -30.83592,
+    "lon": 30.3639
+  },
+  {
+    "id": "way/89090859",
+    "name": "Maritzburg Golf Club",
+    "town": "Pietermaritzburg",
+    "province": "KwaZulu-Natal",
+    "lat": -29.61349,
+    "lon": 30.41561
+  },
+  {
+    "id": "way/1100668213",
+    "name": "Mashie Course, Windsor Park",
+    "town": "Durban North",
+    "province": "KwaZulu-Natal",
+    "lat": -29.81702,
+    "lon": 31.02987
+  },
+  {
+    "id": "way/95498026",
+    "name": "Melmoth Golf Course",
+    "town": "Melmoth",
+    "province": "KwaZulu-Natal",
+    "lat": -28.59245,
+    "lon": 31.38963
+  },
+  {
+    "id": "way/87548277",
+    "name": "Mini Golf",
+    "town": "Phuthaditjhaba",
+    "province": "KwaZulu-Natal",
+    "lat": -28.66338,
+    "lon": 28.99857
+  },
+  {
+    "id": "way/1384775486",
+    "name": "Monzi",
+    "town": "Mtubatuba",
+    "province": "KwaZulu-Natal",
+    "lat": -28.42692,
+    "lon": 32.303
+  },
+  {
+    "id": "way/87256045",
+    "name": "Mtunzini Country Club",
+    "town": "Empangeni",
+    "province": "KwaZulu-Natal",
+    "lat": -28.94858,
+    "lon": 31.76333
+  },
+  {
+    "id": "way/1571295304",
+    "name": "Mzingazi Golf Estate",
+    "town": "Richards Bay",
+    "province": "KwaZulu-Natal",
+    "lat": -28.77025,
+    "lon": 32.10514
+  },
+  {
+    "id": "way/1104591357",
+    "name": "Noodsburg Country Club",
+    "town": "Greytown",
+    "province": "KwaZulu-Natal",
+    "lat": -29.34988,
+    "lon": 30.68734
+  },
+  {
+    "id": "way/431013100",
+    "name": "Papwa Sewgolum Golf Course",
+    "town": "Clermont",
+    "province": "KwaZulu-Natal",
+    "lat": -29.80052,
+    "lon": 30.96995
+  },
+  {
+    "id": "way/430758859",
+    "name": "Port Edward Country Club",
+    "town": "Port Edward",
+    "province": "KwaZulu-Natal",
+    "lat": -31.05397,
+    "lon": 30.21829
+  },
+  {
+    "id": "way/126507493",
+    "name": "Port Shepstone Country Club",
+    "town": "Port Shepstone",
+    "province": "KwaZulu-Natal",
+    "lat": -30.72818,
+    "lon": 30.45652
+  },
+  {
+    "id": "way/796421119",
+    "name": "Richmond Golf Course",
+    "town": "Richmond",
+    "province": "KwaZulu-Natal",
+    "lat": -29.88682,
+    "lon": 30.27708
+  },
+  {
+    "id": "way/1102335374",
+    "name": "Royal Durban Golf Club",
+    "town": "Durban",
+    "province": "KwaZulu-Natal",
+    "lat": -29.84471,
+    "lon": 31.01395
+  },
+  {
+    "id": "way/108870505",
+    "name": "Sakabula",
+    "town": "Howick",
+    "province": "KwaZulu-Natal",
+    "lat": -29.52678,
+    "lon": 30.23281
+  },
+  {
+    "id": "node/6594758684",
+    "name": "San Lameer Country Club",
+    "town": "Portobello",
+    "province": "KwaZulu-Natal",
+    "lat": -30.94043,
+    "lon": 30.29273
+  },
+  {
+    "id": "way/299924272",
+    "name": "Selbourne Golf Estate",
+    "town": "Scottburgh",
+    "province": "KwaZulu-Natal",
+    "lat": -30.37229,
+    "lon": 30.6777
+  },
+  {
+    "id": "way/702292952",
+    "name": "Southbroom Golf Club",
+    "town": "Margate",
+    "province": "KwaZulu-Natal",
+    "lat": -30.9216,
+    "lon": 30.32042
+  },
+  {
+    "id": "way/208557605",
+    "name": "St Cathryn's Golf Estate",
+    "town": "Greytown",
+    "province": "KwaZulu-Natal",
+    "lat": -28.98145,
+    "lon": 30.8158
+  },
+  {
+    "id": "relation/14638768",
+    "name": "The Lakes at Mount Edgcombe Country Club",
+    "town": "Umhlanga Rocks",
+    "province": "KwaZulu-Natal",
+    "lat": -29.72469,
+    "lon": 31.04927
+  },
+  {
+    "id": "relation/14634796",
+    "name": "The Woods at Mount Edgecombe Country Club",
+    "town": "Umhlanga Rocks",
+    "province": "KwaZulu-Natal",
+    "lat": -29.71288,
+    "lon": 31.04712
+  },
+  {
+    "id": "way/299917369",
+    "name": "Umdoni Golf Club",
+    "town": "Scottburgh",
+    "province": "KwaZulu-Natal",
+    "lat": -30.39449,
+    "lon": 30.68505
+  },
+  {
+    "id": "way/8795114",
+    "name": "Umhlali Country Club",
+    "town": "Shaka's Head",
+    "province": "KwaZulu-Natal",
+    "lat": -29.51403,
+    "lon": 31.19402
+  },
+  {
+    "id": "way/1104025559",
+    "name": "Umkomaas Golf Course",
+    "town": "Umkomaas",
+    "province": "KwaZulu-Natal",
+    "lat": -30.20965,
+    "lon": 30.79135
+  },
+  {
+    "id": "way/298000010",
+    "name": "Undoni Driving Range",
+    "town": "Scottburgh",
+    "province": "KwaZulu-Natal",
+    "lat": -30.38102,
+    "lon": 30.67522
+  },
+  {
+    "id": "node/822099211",
+    "name": "Utrecht Golf Course",
+    "town": "Osizweni",
+    "province": "KwaZulu-Natal",
+    "lat": -27.64075,
+    "lon": 30.33785
+  },
+  {
+    "id": "way/87691544",
+    "name": "Victoria Country Club",
+    "town": "Pietermaritzburg",
+    "province": "KwaZulu-Natal",
+    "lat": -29.57084,
+    "lon": 30.32845
+  },
+  {
+    "id": "node/471113016",
+    "name": "Vryheid Golf Course",
+    "town": "Vryheid",
+    "province": "KwaZulu-Natal",
+    "lat": -27.77989,
+    "lon": 30.79562
+  },
+  {
+    "id": "way/25744061",
+    "name": "Windsor Park Golf Course",
+    "town": "Durban North",
+    "province": "KwaZulu-Natal",
+    "lat": -29.81412,
+    "lon": 31.02594
+  },
+  {
+    "id": "way/1098835647",
+    "name": "Chrome Golf Club",
+    "town": "Steelpoort",
+    "province": "Limpopo",
+    "lat": -24.79169,
+    "lon": 30.16545
+  },
+  {
+    "id": "way/170953893",
+    "name": "Drakensig Golf Course",
+    "town": "Hoedspruit",
+    "province": "Limpopo",
+    "lat": -24.34949,
+    "lon": 30.92923
+  },
+  {
+    "id": "way/1584535168",
+    "name": "Fairview Golf Course",
+    "town": "Tzaneen",
+    "province": "Limpopo",
+    "lat": -23.82262,
+    "lon": 30.17458
+  },
+  {
+    "id": "way/209776024",
+    "name": "Groblersdal Golf Club",
+    "town": "Groblersdal",
+    "province": "Limpopo",
+    "lat": -25.18091,
+    "lon": 29.40326
+  },
+  {
+    "id": "way/44104233",
+    "name": "Hans Merensky Golf Course",
+    "town": "Phalaborwa",
+    "province": "Limpopo",
+    "lat": -23.96582,
+    "lon": 31.17081
+  },
+  {
+    "id": "way/642359833",
+    "name": "Kameeldoring Golf Course",
+    "town": "Mokopane",
+    "province": "Limpopo",
+    "lat": -24.21504,
+    "lon": 28.98952
+  },
+  {
+    "id": "way/205694510",
+    "name": "Koro Creek Golf Estate",
+    "town": "Modimolle",
+    "province": "Limpopo",
+    "lat": -24.69472,
+    "lon": 28.3868
+  },
+  {
+    "id": "way/439560124",
+    "name": "Legend Golf & Safari Resort",
+    "town": "Sekgakgapeng",
+    "province": "Limpopo",
+    "lat": -24.20259,
+    "lon": 28.70857
+  },
+  {
+    "id": "relation/2429536",
+    "name": "Mogol Golf Club",
+    "town": "Lephalale",
+    "province": "Limpopo",
+    "lat": -23.69006,
+    "lon": 27.68682
+  },
+  {
+    "id": "way/637775605",
+    "name": "Musina golf club",
+    "town": "Musina",
+    "province": "Limpopo",
+    "lat": -22.34257,
+    "lon": 30.05019
+  },
+  {
+    "id": "way/95458934",
+    "name": "Retief Goosen Gholf Academy",
+    "town": "Polokwane",
+    "province": "Limpopo",
+    "lat": -23.9277,
+    "lon": 29.461
+  },
+  {
+    "id": "way/379237679",
+    "name": "Thabazimbi Golf Course",
+    "town": "Thabazimbi",
+    "province": "Limpopo",
+    "lat": -24.63626,
+    "lon": 27.37406
+  },
+  {
+    "id": "way/444810717",
+    "name": "Tzaneen Country Club",
+    "town": "Tzaneen",
+    "province": "Limpopo",
+    "lat": -23.74525,
+    "lon": 30.11446
+  },
+  {
+    "id": "way/1103242135",
+    "name": "University Limpopo Golf Club",
+    "town": "Mankweng",
+    "province": "Limpopo",
+    "lat": -23.89752,
+    "lon": 29.73718
+  },
+  {
+    "id": "way/1128277404",
+    "name": "Zebedelia Golf Course (Abandoned)",
+    "town": "Chuenespoort",
+    "province": "Limpopo",
+    "lat": -24.29053,
+    "lon": 29.30113
+  },
+  {
+    "id": "way/1314683360",
+    "name": "Badplaas Golf Course",
+    "town": "Badplaas",
+    "province": "Mpumalanga",
+    "lat": -25.9355,
+    "lon": 30.51975
+  },
+  {
+    "id": "way/506068965",
+    "name": "Bankenveld Golf club",
+    "town": "Witbank",
+    "province": "Mpumalanga",
+    "lat": -25.90656,
+    "lon": 29.28893
+  },
+  {
+    "id": "relation/11020310",
+    "name": "Championship Course",
+    "town": "Malalane",
+    "province": "Mpumalanga",
+    "lat": -25.44434,
+    "lon": 31.5362
+  },
+  {
+    "id": "way/209180072",
+    "name": "Disused Grootvlei Golf Course",
+    "town": "Balfour",
+    "province": "Mpumalanga",
+    "lat": -26.80541,
+    "lon": 28.51393
+  },
+  {
+    "id": "way/429382792",
+    "name": "Graceland",
+    "town": "Secunda",
+    "province": "Mpumalanga",
+    "lat": -26.51128,
+    "lon": 29.16387
+  },
+  {
+    "id": "way/159639478",
+    "name": "Highland Gate Golf & Trout Estate",
+    "town": "Waterval Boven",
+    "province": "Mpumalanga",
+    "lat": -25.44489,
+    "lon": 30.20975
+  },
+  {
+    "id": "relation/4538718",
+    "name": "Kinross Golf Club",
+    "town": "Evander",
+    "province": "Mpumalanga",
+    "lat": -26.41853,
+    "lon": 29.10882
+  },
+  {
+    "id": "way/612980111",
+    "name": "Kranspoort Golf Course",
+    "town": "Groblersdal",
+    "province": "Mpumalanga",
+    "lat": -25.4333,
+    "lon": 29.42116
+  },
+  {
+    "id": "way/53458180",
+    "name": "Malelane Golf Club",
+    "town": "Malalane",
+    "province": "Mpumalanga",
+    "lat": -25.46384,
+    "lon": 31.54469
+  },
+  {
+    "id": "way/41519245",
+    "name": "Matumi Golf Course",
+    "town": "Mbombela",
+    "province": "Mpumalanga",
+    "lat": -25.47931,
+    "lon": 31.00128
+  },
+  {
+    "id": "way/205297264",
+    "name": "Middelburg Country Club",
+    "town": "Middelburg",
+    "province": "Mpumalanga",
+    "lat": -25.77498,
+    "lon": 29.44184
+  },
+  {
+    "id": "way/1458714714",
+    "name": "National Junior Development Centre",
+    "town": "Malalane",
+    "province": "Mpumalanga",
+    "lat": -25.45029,
+    "lon": 31.53712
+  },
+  {
+    "id": "way/256345324",
+    "name": "Pilgrim's Rest Golf Course",
+    "town": "Graskop",
+    "province": "Mpumalanga",
+    "lat": -24.88206,
+    "lon": 30.74101
+  },
+  {
+    "id": "way/95613969",
+    "name": "Sabie golf",
+    "town": "Mount Anderson",
+    "province": "Mpumalanga",
+    "lat": -25.10528,
+    "lon": 30.77636
+  },
+  {
+    "id": "way/150927687",
+    "name": "Sabie River Sun",
+    "town": "Hazyview",
+    "province": "Mpumalanga",
+    "lat": -25.03504,
+    "lon": 31.11456
+  },
+  {
+    "id": "way/1212646326",
+    "name": "Skukuza Golf Club",
+    "town": "Skukuza",
+    "province": "Mpumalanga",
+    "lat": -24.98673,
+    "lon": 31.57694
+  },
+  {
+    "id": "way/185583421",
+    "name": "Volksrust Golf Club",
+    "town": "Volksrust",
+    "province": "Mpumalanga",
+    "lat": -27.37727,
+    "lon": 29.87392
+  },
+  {
+    "id": "node/339065237",
+    "name": "Brits Golf Club",
+    "town": "Schoemansville",
+    "province": "North West",
+    "lat": -25.69838,
+    "lon": 27.85318
+  },
+  {
+    "id": "way/181375919",
+    "name": "Christiana Golf Klub",
+    "town": "Christiana",
+    "province": "North West",
+    "lat": -27.89622,
+    "lon": 25.15357
+  },
+  {
+    "id": "way/1127825370",
+    "name": "Klerksdorp golf course",
+    "town": "Klerksdorp",
+    "province": "North West",
+    "lat": -26.87981,
+    "lon": 26.65577
+  },
+  {
+    "id": "way/1069794283",
+    "name": "Koster Golfklub",
+    "town": "Koster",
+    "province": "North West",
+    "lat": -25.87359,
+    "lon": 26.89376
+  },
+  {
+    "id": "node/9107161590",
+    "name": "Lichtenburg Golf Course",
+    "town": "Lichtenburg",
+    "province": "North West",
+    "lat": -26.18284,
+    "lon": 26.17139
+  },
+  {
+    "id": "way/182253893",
+    "name": "Lost City Golf Course",
+    "town": "Sun City",
+    "province": "North West",
+    "lat": -25.33414,
+    "lon": 27.08936
+  },
+  {
+    "id": "way/107756097",
+    "name": "Magalies Park",
+    "town": "Kosmos",
+    "province": "North West",
+    "lat": -25.75429,
+    "lon": 27.781
+  },
+  {
+    "id": "way/1247128592",
+    "name": "Millvale Driving Range",
+    "town": "Koster",
+    "province": "North West",
+    "lat": -25.69011,
+    "lon": 26.91104
+  },
+  {
+    "id": "way/1247128594",
+    "name": "Millvale Golf Course",
+    "town": "Koster",
+    "province": "North West",
+    "lat": -25.69635,
+    "lon": 26.91412
+  },
+  {
+    "id": "way/944208619",
+    "name": "Palms Golf Club",
+    "town": "mafikeng",
+    "province": "North West",
+    "lat": -25.81147,
+    "lon": 25.6436
+  },
+  {
+    "id": "relation/10701236",
+    "name": "Pecanwood",
+    "town": "Kosmos",
+    "province": "North West",
+    "lat": -25.76406,
+    "lon": 27.85605
+  },
+  {
+    "id": "way/168960653",
+    "name": "Potchefstroom Country Club",
+    "town": "Potchefstroom",
+    "province": "North West",
+    "lat": -26.71999,
+    "lon": 27.10703
+  },
+  {
+    "id": "way/182262937",
+    "name": "Rustenburg Golf Club",
+    "town": "Rustenburg",
+    "province": "North West",
+    "lat": -25.6664,
+    "lon": 27.22817
+  },
+  {
+    "id": "way/208076367",
+    "name": "Seasons Eco Golf Estate",
+    "town": "Schoemansville",
+    "province": "North West",
+    "lat": -25.69804,
+    "lon": 27.84733
+  },
+  {
+    "id": "way/444074277",
+    "name": "Stilfontein Golf Club",
+    "town": "Khuma",
+    "province": "North West",
+    "lat": -26.82399,
+    "lon": 26.82921
+  },
+  {
+    "id": "way/1516928087",
+    "name": "The Gary Player Golf Course and Country Club",
+    "town": "Sun City",
+    "province": "North West",
+    "lat": -25.33957,
+    "lon": 27.10674
+  },
+  {
+    "id": "way/561345542",
+    "name": "Wolmaransstad Golf Club",
+    "town": "Wolmaransstad",
+    "province": "North West",
+    "lat": -27.2131,
+    "lon": 25.99006
+  },
+  {
+    "id": "way/115644468",
+    "name": "Aggeneys Golf Course",
+    "town": "Aggeneys",
+    "province": "Northern Cape",
+    "lat": -29.26483,
+    "lon": 18.82614
+  },
+  {
+    "id": "way/108138426",
+    "name": "Carnarvon Golf Club",
+    "town": "Carnarvon",
+    "province": "Northern Cape",
+    "lat": -30.97254,
+    "lon": 22.11845
+  },
+  {
+    "id": "way/108334411",
+    "name": "Colesburg Golf Club",
+    "town": "Colesberg",
+    "province": "Northern Cape",
+    "lat": -30.73242,
+    "lon": 25.07834
+  },
+  {
+    "id": "way/153266072",
+    "name": "Desert Palace Golf Course & Casino",
+    "town": "Upington",
+    "province": "Northern Cape",
+    "lat": -28.42362,
+    "lon": 21.29594
+  },
+  {
+    "id": "way/224029389",
+    "name": "Eureka Golf Club",
+    "town": "Upington",
+    "province": "Northern Cape",
+    "lat": -28.4702,
+    "lon": 21.19655
+  },
+  {
+    "id": "way/474455910",
+    "name": "Groblershoop Gholf Corse",
+    "town": "Groblershoop",
+    "province": "Northern Cape",
+    "lat": -28.89782,
+    "lon": 21.97998
+  },
+  {
+    "id": "node/8638017954",
+    "name": "Kenhardt Golf Club",
+    "town": "Kenhardt",
+    "province": "Northern Cape",
+    "lat": -29.36138,
+    "lon": 21.13431
+  },
+  {
+    "id": "way/26706414",
+    "name": "Kimberley Golf Club",
+    "town": "Kimberley",
+    "province": "Northern Cape",
+    "lat": -28.69689,
+    "lon": 24.77228
+  },
+  {
+    "id": "way/194779340",
+    "name": "Magersfontein Memorial Golf Estate",
+    "town": "Jacobsdal",
+    "province": "Northern Cape",
+    "lat": -29.02407,
+    "lon": 24.65052
+  },
+  {
+    "id": "way/193318342",
+    "name": "Oranjemund Golf Course",
+    "town": "Alexander Bay",
+    "province": "Northern Cape",
+    "lat": -28.60458,
+    "lon": 16.4511
+  },
+  {
+    "id": "way/108233479",
+    "name": "Prieska Golf Club",
+    "town": "Prieska",
+    "province": "Northern Cape",
+    "lat": -29.66787,
+    "lon": 22.76167
+  },
+  {
+    "id": "way/181375917",
+    "name": "Sishen Golf Club",
+    "town": "Kathu",
+    "province": "Northern Cape",
+    "lat": -27.6854,
+    "lon": 23.05622
+  },
+  {
+    "id": "way/109267299",
+    "name": "Victoria West Golf Club",
+    "town": "Victoria West",
+    "province": "Northern Cape",
+    "lat": -31.40142,
+    "lon": 23.13538
+  },
+  {
+    "id": "way/49188988",
+    "name": "Arabella Country Estate",
+    "town": "Kleinmond",
+    "province": "Western Cape",
+    "lat": -34.31589,
+    "lon": 19.13099
+  },
+  {
+    "id": "way/1578121463",
+    "name": "Atlantic Beach Links",
+    "town": "Melkbosstrand",
+    "province": "Western Cape",
+    "lat": -33.74229,
+    "lon": 18.44915
+  },
+  {
+    "id": "way/167590536",
+    "name": "Beaufort West Golf Course",
+    "town": "Beaufort West",
+    "province": "Western Cape",
+    "lat": -32.34115,
+    "lon": 22.57375
+  },
+  {
+    "id": "way/1545068759",
+    "name": "Bellville Golf Club",
+    "town": "Parow",
+    "province": "Western Cape",
+    "lat": -33.87551,
+    "lon": 18.61875
+  },
+  {
+    "id": "way/108193740",
+    "name": "Berg River Golf Club",
+    "town": "Velddrif",
+    "province": "Western Cape",
+    "lat": -32.77554,
+    "lon": 18.16273
+  },
+  {
+    "id": "way/98594913",
+    "name": "Bonnievale Golf Course",
+    "town": "Ashton",
+    "province": "Western Cape",
+    "lat": -33.92113,
+    "lon": 20.10649
+  },
+  {
+    "id": "node/14245136267",
+    "name": "Bramble Hill",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.96347,
+    "lon": 22.39987
+  },
+  {
+    "id": "way/766327120",
+    "name": "Bredasdorp Golf Club",
+    "town": "Bredasdorp",
+    "province": "Western Cape",
+    "lat": -34.54412,
+    "lon": 20.05357
+  },
+  {
+    "id": "way/93613232",
+    "name": "Ceres Golf Course",
+    "town": "Ceres",
+    "province": "Western Cape",
+    "lat": -33.37763,
+    "lon": 19.30374
+  },
+  {
+    "id": "way/108188290",
+    "name": "Citrusdal Golf Club",
+    "town": "Citrusdal",
+    "province": "Western Cape",
+    "lat": -32.59064,
+    "lon": 19.00855
+  },
+  {
+    "id": "way/1547059735",
+    "name": "Clanwilliam Golf Club",
+    "town": "Clanwilliam",
+    "province": "Western Cape",
+    "lat": -32.19379,
+    "lon": 18.90287
+  },
+  {
+    "id": "way/7283399",
+    "name": "Clovelly Country Club",
+    "town": "Simon's Town",
+    "province": "Western Cape",
+    "lat": -34.12291,
+    "lon": 18.42393
+  },
+  {
+    "id": "way/122671625",
+    "name": "Darling Golf Course",
+    "town": "Darling",
+    "province": "Western Cape",
+    "lat": -33.37921,
+    "lon": 18.39241
+  },
+  {
+    "id": "relation/19788095",
+    "name": "De Zalze Golf Course",
+    "town": "Stellenbosch",
+    "province": "Western Cape",
+    "lat": -33.97466,
+    "lon": 18.83164
+  },
+  {
+    "id": "way/145780587",
+    "name": "Devonvale Golf Course",
+    "town": "Stellenbosch",
+    "province": "Western Cape",
+    "lat": -33.88309,
+    "lon": 18.80123
+  },
+  {
+    "id": "way/25684758",
+    "name": "Durbanville Golf Club",
+    "town": "Durbanville",
+    "province": "Western Cape",
+    "lat": -33.83759,
+    "lon": 18.66047
+  },
+  {
+    "id": "way/88132789",
+    "name": "Erinvale Estate",
+    "town": "Somerset West",
+    "province": "Western Cape",
+    "lat": -34.06396,
+    "lon": 18.8828
+  },
+  {
+    "id": "relation/18535663",
+    "name": "Fairview",
+    "town": "Strand",
+    "province": "Western Cape",
+    "lat": -34.13936,
+    "lon": 18.86831
+  },
+  {
+    "id": "way/47154776",
+    "name": "Fancourt Golf Estate",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.9608,
+    "lon": 22.41238
+  },
+  {
+    "id": "way/259022668",
+    "name": "Gansbaai Golf Course",
+    "town": "Gansbaai",
+    "province": "Western Cape",
+    "lat": -34.6151,
+    "lon": 19.34398
+  },
+  {
+    "id": "way/47154781",
+    "name": "George Golf Club",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.95751,
+    "lon": 22.44149
+  },
+  {
+    "id": "way/1562913118",
+    "name": "Glenwood Golf Course",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.97263,
+    "lon": 22.49394
+  },
+  {
+    "id": "way/17262142",
+    "name": "Golf Driving Range",
+    "town": "Cape Town",
+    "province": "Western Cape",
+    "lat": -34.00652,
+    "lon": 18.48281
+  },
+  {
+    "id": "way/210386368",
+    "name": "Goose Valley Golf Club",
+    "town": "Plettenberg Bay",
+    "province": "Western Cape",
+    "lat": -34.02861,
+    "lon": 23.38175
+  },
+  {
+    "id": "relation/16313591",
+    "name": "Greenways Golf Course",
+    "town": "Strand",
+    "province": "Western Cape",
+    "lat": -34.12926,
+    "lon": 18.84049
+  },
+  {
+    "id": "way/1233568722",
+    "name": "Hazendal Golf Course",
+    "town": "Kuilsrivier",
+    "province": "Western Cape",
+    "lat": -33.89771,
+    "lon": 18.72163
+  },
+  {
+    "id": "relation/19035569",
+    "name": "Helderberg Golf Club",
+    "town": "Somerset West",
+    "province": "Western Cape",
+    "lat": -34.04516,
+    "lon": 18.81832
+  },
+  {
+    "id": "way/47154778",
+    "name": "Kingswood Golf Estate",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.96957,
+    "lon": 22.43283
+  },
+  {
+    "id": "way/89411460",
+    "name": "Kleinmond Golg Club",
+    "town": "Kleinmond",
+    "province": "Western Cape",
+    "lat": -34.32939,
+    "lon": 19.03795
+  },
+  {
+    "id": "way/211752194",
+    "name": "Kuilsrivier Golf Club",
+    "town": "Kuilsrivier",
+    "province": "Western Cape",
+    "lat": -33.90542,
+    "lon": 18.70962
+  },
+  {
+    "id": "way/1237251120",
+    "name": "Ladismith Golf Course",
+    "town": "Ladismith",
+    "province": "Western Cape",
+    "lat": -33.49006,
+    "lon": 21.25999
+  },
+  {
+    "id": "node/8299879110",
+    "name": "Mashie Golf Langebaan",
+    "town": "Langebaan",
+    "province": "Western Cape",
+    "lat": -33.08579,
+    "lon": 18.04191
+  },
+  {
+    "id": "way/5111704",
+    "name": "Metropolitan Golf Course",
+    "town": "Cape Town",
+    "province": "Western Cape",
+    "lat": -33.90346,
+    "lon": 18.4044
+  },
+  {
+    "id": "relation/3096148",
+    "name": "Milnerton Golf Club",
+    "town": "Milnerton",
+    "province": "Western Cape",
+    "lat": -33.86907,
+    "lon": 18.49222
+  },
+  {
+    "id": "node/14245136266",
+    "name": "Montagu at Fancourt",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.95311,
+    "lon": 22.40471
+  },
+  {
+    "id": "way/104895429",
+    "name": "Moorreesburg Golf Club​​​​",
+    "town": "Moorreesburg",
+    "province": "Western Cape",
+    "lat": -33.15948,
+    "lon": 18.66812
+  },
+  {
+    "id": "relation/2763719",
+    "name": "Mossel Bay Golf Club",
+    "town": "Mossel Bay",
+    "province": "Western Cape",
+    "lat": -34.19135,
+    "lon": 22.12817
+  },
+  {
+    "id": "relation/1067677",
+    "name": "Mowbray Golf Club",
+    "town": "Cape Town",
+    "province": "Western Cape",
+    "lat": -33.94788,
+    "lon": 18.49582
+  },
+  {
+    "id": "way/122020225",
+    "name": "Oubaai",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -34.04951,
+    "lon": 22.41888
+  },
+  {
+    "id": "way/77739286",
+    "name": "Oudtshoorn Golf Club",
+    "town": "Oudtshoorn",
+    "province": "Western Cape",
+    "lat": -33.58919,
+    "lon": 22.22351
+  },
+  {
+    "id": "node/14245136265",
+    "name": "Outeniqua Golf Course",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.9531,
+    "lon": 22.40787
+  },
+  {
+    "id": "way/34400768",
+    "name": "Parow Golf Course",
+    "town": "Parow",
+    "province": "Western Cape",
+    "lat": -33.89342,
+    "lon": 18.57172
+  },
+  {
+    "id": "way/1585596716",
+    "name": "Pearl Valley",
+    "town": "Paarl",
+    "province": "Western Cape",
+    "lat": -33.82127,
+    "lon": 18.98039
+  },
+  {
+    "id": "way/1578455909",
+    "name": "Pezula GC",
+    "town": "Knysna",
+    "province": "Western Cape",
+    "lat": -34.07354,
+    "lon": 23.09434
+  },
+  {
+    "id": "node/757353947",
+    "name": "Pezula Golf Estate",
+    "town": "Knysna",
+    "province": "Western Cape",
+    "lat": -34.06948,
+    "lon": 23.09011
+  },
+  {
+    "id": "way/176232065",
+    "name": "Plett Country Club",
+    "town": "Plettenberg Bay",
+    "province": "Western Cape",
+    "lat": -34.06524,
+    "lon": 23.34793
+  },
+  {
+    "id": "node/553013828",
+    "name": "Porterville Golf Club",
+    "town": "Porterville",
+    "province": "Western Cape",
+    "lat": -33.00794,
+    "lon": 19.00205
+  },
+  {
+    "id": "way/112167272",
+    "name": "Riversdale Golfcourse",
+    "town": "Riversdale",
+    "province": "Western Cape",
+    "lat": -34.11212,
+    "lon": 21.28033
+  },
+  {
+    "id": "relation/10698368",
+    "name": "Rondebosch Golf Club",
+    "town": "Cape Town",
+    "province": "Western Cape",
+    "lat": -33.95248,
+    "lon": 18.49315
+  },
+  {
+    "id": "way/229791608",
+    "name": "Royal Cape Golf Club",
+    "town": "Cape Town",
+    "province": "Western Cape",
+    "lat": -34.01907,
+    "lon": 18.48895
+  },
+  {
+    "id": "way/229172832",
+    "name": "Saladanha Bay - Abandoned",
+    "town": "Saldanha",
+    "province": "Western Cape",
+    "lat": -33.01615,
+    "lon": 17.91757
+  },
+  {
+    "id": "node/1495050227",
+    "name": "Sedge Links",
+    "town": "Sedgefield",
+    "province": "Western Cape",
+    "lat": -34.0097,
+    "lon": 22.75612
+  },
+  {
+    "id": "relation/19989284",
+    "name": "Shelley Point Golf Club",
+    "town": "Paternoster",
+    "province": "Western Cape",
+    "lat": -32.71078,
+    "lon": 17.96995
+  },
+  {
+    "id": "way/88267573",
+    "name": "Silwerstrand Golf and River Estate",
+    "town": "Robertson",
+    "province": "Western Cape",
+    "lat": -33.81185,
+    "lon": 19.85028
+  },
+  {
+    "id": "relation/22006112",
+    "name": "Simola Golf Course",
+    "town": "Knysna",
+    "province": "Western Cape",
+    "lat": -34.00574,
+    "lon": 23.03058
+  },
+  {
+    "id": "relation/19117574",
+    "name": "Somerset West Golf Club",
+    "town": "Somerset West",
+    "province": "Western Cape",
+    "lat": -34.08114,
+    "lon": 18.83682
+  },
+  {
+    "id": "way/947275731",
+    "name": "Steenberg Golf Club",
+    "town": "Hout Bay",
+    "province": "Western Cape",
+    "lat": -34.06796,
+    "lon": 18.42695
+  },
+  {
+    "id": "way/74141481",
+    "name": "Stellenbosch Golf Club",
+    "town": "Stellenbosch",
+    "province": "Western Cape",
+    "lat": -33.96214,
+    "lon": 18.84706
+  },
+  {
+    "id": "way/219639138",
+    "name": "Stilbaai Golf Club",
+    "town": "Stilbaai",
+    "province": "Western Cape",
+    "lat": -34.3865,
+    "lon": 21.41292
+  },
+  {
+    "id": "way/127339204",
+    "name": "Strand Golf Club",
+    "town": "Strand",
+    "province": "Western Cape",
+    "lat": -34.09663,
+    "lon": 18.81964
+  },
+  {
+    "id": "way/1106092367",
+    "name": "Strand Putt-Putt",
+    "town": "Strand",
+    "province": "Western Cape",
+    "lat": -34.10443,
+    "lon": 18.81692
+  },
+  {
+    "id": "way/177153201",
+    "name": "Swellendam Golf Club",
+    "town": "Swellendam",
+    "province": "Western Cape",
+    "lat": -34.01677,
+    "lon": 20.43029
+  },
+  {
+    "id": "way/47154775",
+    "name": "The Links at Fancourt",
+    "town": "George",
+    "province": "Western Cape",
+    "lat": -33.96776,
+    "lon": 22.41567
+  },
+  {
+    "id": "way/34546445",
+    "name": "Wagner's Golf Academy",
+    "town": "Durbanville",
+    "province": "Western Cape",
+    "lat": -33.85626,
+    "lon": 18.66891
+  },
+  {
+    "id": "way/219194087",
+    "name": "Wellington Golf Club SAF",
+    "town": "Wellington",
+    "province": "Western Cape",
+    "lat": -33.64716,
+    "lon": 18.98655
+  },
+  {
+    "id": "relation/3065250",
+    "name": "Westlake Golf Club",
+    "town": "Hout Bay",
+    "province": "Western Cape",
+    "lat": -34.08246,
+    "lon": 18.44739
+  },
+  {
+    "id": "way/28860044",
+    "name": "Worcester Golf Course",
+    "town": "Worcester",
+    "province": "Western Cape",
+    "lat": -33.62175,
+    "lon": 19.44301
+  }
+]
