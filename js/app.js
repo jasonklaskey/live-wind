@@ -178,7 +178,7 @@ function drawRose() {
     rose.append(label);
   }
   needle.append(svgEl("path", { id: "wedge", d: wedgePath() }));
-  needle.append(svgEl("polygon", { id: "arrow", points: "160,0 186,60 160,45 134,60" }));
+  needle.append(svgEl("polygon", { id: "arrow", points: "160,-14 204,84 160,62 116,84" }));
 }
 
 function setNeedle(deg) {
